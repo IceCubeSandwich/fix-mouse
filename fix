@@ -1,0 +1,6 @@
+killall VBoxClient
+VBoxClient --vmsvga &
+VBoxClient --clipboard &
+VBoxClient --seamless &
+VBoxClient --draganddrop &
+VBoxClient --checkhostversion &
